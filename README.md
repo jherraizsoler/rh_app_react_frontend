@@ -3,11 +3,11 @@
 **                 Readme realizado por Jorge Herraiz Soler                   **
 
 ---------------------------------------------------------------------------------------------------------
-|      Procedimiento para iniciar desde cero este proyecto frontend Sistemas de recursos humanos.       |
+      Procedimiento para iniciar desde cero este proyecto frontend Sistemas de recursos humanos.         
 ---------------------------------------------------------------------------------------------------------
 
 
-# R E Q U E R I M I E N T O S     T E C N I C O S    Y     P R A C T I C O S
+# REQUERIMIENTOS  TECNICOS  Y  PRACTICOS
 
  1. Tener Visual Studio Code Version 1.103.1 (user setup)
 
@@ -17,7 +17,7 @@
  
  4. Tener iniciado el proyecto Backend -- rh_springboot_backend
 
-# P R O C E D I M I E N T O    S T A R T    P R O Y E C T   W E B    R R H H
+# PROCEDIMIENTO  START  PROYECT  WEB   RR HH
 
  1. Abres una Terminal en Terminal > New Terminal.
     >> Se te abrira en el directorio del proyecto
