@@ -3,7 +3,7 @@
 **                 Readme realizado por Jorge Herraiz Soler                   **
 
 ---------------------------------------------------------------------------------------------------------
-|      Procedimiento para iniciar desde cero este proyecto frontend Sistemas de recursos humanos.        |
+|      Procedimiento para iniciar desde cero este proyecto frontend Sistemas de recursos humanos.        
 ---------------------------------------------------------------------------------------------------------
 
 
